@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1장. 극한 | 미적분학 학습 노트</title>
+
+  <!-- MathJax -->
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [["$", "$"], ["\\(", "\\)"]],
+        displayMath: [["$$", "$$"], ["\\[", "\\]"]]
+      }
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>1장. 극한 (Limits)</h1>
+      <p>함수의 극한 값과 다양한 극한 계산</p>
+    </header>
+
+    <p><a href="../index.html">⬅ 홈으로 돌아가기</a></p>
+
+    <article class="page-inner">
+      <h2>극한의 정의</h2>
+      <p>
+        함수 $f(x)$가 $x\to a$에서 극한 $L$을 갖는다는 것은, 모든 $\varepsilon>0$에 대해 적당한 $\delta>0$가 존재하여
+      </p>
+      <p>
+        $$0 < |x-a| < \delta \implies |f(x)-L| < \varepsilon$$
+      </p>
+
+      <h2>예제 1</h2>
+      <p>다항함수 극한:</p>
+      <p>$$\lim_{x\to 2} (3x^2 - 5x + 1) = 7$$</p>
+
+      <h2>예제 2 (극한 연속성)</h2>
+      <p>연속함수 $f(x)=\sin x$에 대해</p>
+      <p>$$\lim_{x\to0} \frac{\sin x}{x} = 1$$</p>
+
+      <h2>무한 극한</h2>
+      <p>수열 극한 예시:</p>
+      <p>$$\lim_{n\to\infty} \left(1 + \frac{1}{n} \right)^n = e$$</p>
+    </article>
+
+    <p><a href="../index.html">⬅ 홈으로 돌아가기</a></p>
+  </main>
+</body>
+</html>

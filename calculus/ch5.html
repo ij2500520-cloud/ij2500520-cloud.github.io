@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>5장. 벡터 미적분 | 미적분학 학습 노트</title>
+
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [["$", "$"], ["\\(", "\\)"]],
+        displayMath: [["$$", "$$"], ["\\[", "\\]"]]
+      }
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>5장. 벡터 미적분 (Vector Calculus)</h1>
+      <p>편도함수, 그래디언트, 중적분 소개</p>
+    </header>
+
+    <p><a href="../index.html">⬅ 홈으로 돌아가기</a></p>
+
+    <article class="page-inner">
+      <h2>편미분</h2>
+      <p>
+        함수 $f(x,y)$에 대해:
+      </p>
+      <p>
+        $$f_x = \frac{\partial f}{\partial x}, \quad f_y = \frac{\partial f}{\partial y}$$
+      </p>
+
+      <h2>그래디언트</h2>
+      <p>
+        그래디언트 벡터:
+      </p>
+      <p>
+        $$\nabla f = \left( \frac{\partial f}{\partial x}, \frac{\partial f}{\partial y} \right)$$
+      </p>
+
+      <h2>중적분</h2>
+      <p>
+        직사각형 영역 $D=[a,b]\times[c,d]$에서
+      </p>
+      <p>
+        $$\iint_D f(x,y) dA = \int_a^b \int_c^d f(x,y) \, dy \, dx$$
+      </p>
+    </article>
+
+    <p><a href="../index.html">⬅ 홈으로 돌아가기</a></p>
+  </main>
+</body>
+</html>

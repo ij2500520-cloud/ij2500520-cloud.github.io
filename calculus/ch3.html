@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3장. 적분법 | 미적분학 학습 노트</title>
+
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [["$", "$"], ["\\(", "\\)"]],
+        displayMath: [["$$", "$$"], ["\\[", "\\]"]]
+      }
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>3장. 적분법 (Integration)</h1>
+      <p>구적분과 부정적분의 개념</p>
+    </header>
+
+    <p><a href="../index.html">⬅ 홈으로 돌아가기</a></p>
+
+    <article class="page-inner">
+      <h2>부정적분</h2>
+      <p>
+        부정적분은 도함수의 역연산이며,
+      </p>
+      <p>
+        $$\int f(x) dx = F(x) + C \quad (F'(x)=f(x))$$
+      </p>
+
+      <h2>정적분</h2>
+      <p>
+        정적분은 면적을 의미하며,
+      </p>
+      <p>
+        $$\int_a^b f(x) dx = F(b)-F(a)$$
+      </p>
+
+      <h2>치환적분</h2>
+      <p>
+        $u=\sin x$ 일 때,
+      </p>
+      <p>
+        $$\int \cos x \sin^2 x \, dx = \int u^2 du = \frac{u^3}{3} + C$$
+      </p>
+    </article>
+
+    <p><a href="../index.html">⬅ 홈으로 돌아가기</a></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2장. 미분법 | 미적분학 학습 노트</title>
+
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [["$", "$"], ["\\(", "\\)"]],
+        displayMath: [["$$", "$$"], ["\\[", "\\]"]]
+      }
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>2장. 미분법 (Differentiation)</h1>
+      <p>미분의 기본 정의와 응용</p>
+    </header>
+
+    <p><a href="../index.html">⬅ 홈으로 돌아가기</a></p>
+
+    <article class="page-inner">
+      <h2>미분 정의</h2>
+      <p>
+        함수 $f(x)$의 도함수는
+      </p>
+      <p>
+        $$f'(x) = \lim_{h\to0} \frac{f(x+h)-f(x)}{h}$$
+      </p>
+
+      <h2>기본 미분 공식</h2>
+      <p>
+        $$\frac{d}{dx}x^n = nx^{n-1}$$
+      </p>
+
+      <h2>체인 룰</h2>
+      <p>
+        합성함수 $y=f(g(x))$에 대해
+      </p>
+      <p>
+        $$y' = f'(g(x))g'(x)$$
+      </p>
+
+      <h2>예제</h2>
+      <p>
+        $f(x)=\sin(x^2)$ 일 때,
+      </p>
+      <p>
+        $$f'(x)=2x\cos(x^2)$$
+      </p>
+    </article>
+
+    <p><a href="../index.html">⬅ 홈으로 돌아가기</a></p>
+  </main>
+</body>
+</html>
